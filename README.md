@@ -1,6 +1,6 @@
 # The Aria-MIDI Dataset
 
-[Paper](https://openreview.net/pdf?id=X5hrhgndxW) / [HuggingFace](https://huggingface.co/datasets/loubb/aria-midi)
+[HuggingFace](https://huggingface.co/datasets/loubb/aria-midi)
 
 The Aria-MIDI dataset is a collection of 1,186,253 MIDI files, comprising approximately 100,629 hours of transcribed solo-piano recordings, with metadata in categories including genre, composer, performer, as well as compositional identifiers. We developed Aria-MIDI to serve as a dataset for pre-training generative music models, and are releasing it with the goal of facilitating open research in music information retrieval and generative modeling for symbolic music.
 
@@ -25,7 +25,7 @@ The specific pre-processing filters we employed can be reproduced using utilitie
 
 ## Dataset
 
-As detailed in our [paper](https://openreview.net/pdf?id=X5hrhgndxW), Aria-MIDI was created by transcribing publicly available solo-piano audio recordings into MIDI files. To accomplish this, we developed various tools which we integrated into our data pipeline, which we also release under the [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) license. In particular: 
+As detailed in our paper, Aria-MIDI was created by transcribing publicly available solo-piano audio recordings into MIDI files. To accomplish this, we developed various tools which we integrated into our data pipeline, which we also release under the [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) license. In particular:
 
 [Aria-AMT](https://github.com/EleutherAI/aria-amt). A seq-to-seq piano transcription model which accurately transcribes notes from solo-piano recordings to MIDI. We designed this model to be robust, aiming to maintain note-identification accuracy when transcribing realistic audio from a wide range of recording environments. We also provide an inference engine for Linux/CUDA, supporting batched processing as well as multi-gpu setups.
 
@@ -53,12 +53,13 @@ Metadata was extracted from textual information associated with each original au
 Aria-MIDI is distributed with the [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) license. By accessing this dataset, you declare that you agree to our [disclaimer](https://github.com/loubbrad/aria-midi/blob/main/DISCLAIMER.md). If you use the dataset, or any of the components in our data-pipeline, please cite the paper in which they were introduced:
 
 ```
-@inproceedings{bradshawaria,
-  title={Aria-MIDI: A Dataset of Piano MIDI Files for Symbolic Music Modeling},
+@inproceedings{bradshaw2025aria,
+  title={Aria-MIDI: A dataset of piano MIDI files for symbolic music modeling},
   author={Bradshaw, Louis and Colton, Simon},
   booktitle={International Conference on Learning Representations},
-  year={2025},
-  url={https://openreview.net/forum?id=X5hrhgndxW}, 
+  volume={2025},
+  pages={99894--99910},
+  year={2025}
 }
 ```
 
